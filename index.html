@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Parth Shah | Performance Marketing Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{background:#0f172a;color:#e5e7eb;font-family:Arial;margin:0}
+.container{max-width:1200px;margin:auto;padding:50px}
+nav button{padding:10px 18px;margin-right:10px;background:#111827;color:#fff;border:1px solid #1f2933;border-radius:6px;cursor:pointer}
+nav button.active{background:#2563eb}
+.section{display:none}
+.section.active{display:block}
+img{width:100%;margin:20px 0;border-radius:10px;border:1px solid #1f2933}
+</style>
+<script>
+function show(id){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+document.getElementById(id+'Btn').classList.add('active');
+}
+</script>
+</head>
+<body>
+<div class="container">
+<h1>Parth Shah</h1>
+<p>Performance Marketing Specialist</p>
+<p>📞 +91 9033156336 | ✉️ parthshah654@gmail.com</p>
+
+<nav>
+<button id="amazonBtn" class="active" onclick="show('amazon')">Amazon Ads</button>
+<button id="googleBtn" onclick="show('google')">Google Ads</button>
+<button id="metaBtn" onclick="show('meta')">Meta Ads</button>
+<button id="linkedinBtn" onclick="show('linkedin')">LinkedIn Ads</button>
+</nav>
+
+<div id="amazon" class="section active"><h2>Amazon Ads</h2></div>
+<div id="google" class="section"><h2>Google Ads</h2></div>
+<div id="meta" class="section"><h2>Meta Ads</h2></div>
+<div id="linkedin" class="section">
+<h2>LinkedIn Ads – B2B Lead Generation</h2>
+<p>LinkedIn lead generation campaign for 2D & 3D Video Services targeting Bangalore & Hyderabad.</p>
+<img src="assets/linkedin/linkedin_project_summary.png"><img src="assets/linkedin/linkedin_campaign_breakdown.png"><img src="assets/linkedin/linkedin_results.png">
+</div>
+
+</div>
+</body>
+</html>
